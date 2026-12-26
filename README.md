@@ -2,6 +2,8 @@
 
 末日挂机文字游戏的 3D 场景原型：主角打工赚钱、解锁升级，从正常生活走向经济崩塌与末日求生，最终看前期选择搭起的自给自足系统能撑多少天。本仓库是该游戏的 3D 室内/场景总装原型，场景、物品、人物全部用 Three.js 代码建模，没有使用图片素材。
 
+**Tech stack:** Three.js, single-file HTML/JavaScript. **Quick start:** open `index.html` in any modern browser, no build step.
+
 ## 玩法（原型）
 
 - 拖动旋转，滚轮 / 双指缩放
